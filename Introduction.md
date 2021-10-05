@@ -1,0 +1,1 @@
+TitleGetter is a very simple script made by Python, which is used to get the titles from the websites.
